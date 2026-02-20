@@ -57,6 +57,7 @@ public class Datamanager {
             ArrayList<String> dataItems = readFile();
             taskList = parse(dataItems);
         } catch (IOException e) {
+            System.out.println("bad, don't do that");
             e.printStackTrace();
         }
         return taskList;
